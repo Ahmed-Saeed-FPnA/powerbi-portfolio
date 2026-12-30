@@ -1689,6 +1689,7 @@ CALCULATE(
 | Won Revenue QoQ | Redesign / Quarter change | Text |
 
 </details>
+
 ## Row-Level Security
 
 No role is defined in this model, so every reader sees all deals. The data describes a fictitious company. A live version would need roles, for example by regional office or manager, before being shared.
