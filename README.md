@@ -6,27 +6,30 @@ This repository holds my Power BI projects for finance and commercial reporting.
 
 | Project | Area | Status |
 |---|---|---|
-| [Sales Pipeline Analytics](#1-sales-pipeline-analytics) | CRM and pipeline health | Published |
+| [Sales Pipeline Analytics](#1-sales-pipeline-analytics) | Won revenue, team performance and pipeline health | Published |
 | [Accounts Receivable Dashboard](#2-accounts-receivable-dashboard) | Collections, DSO and credit exposure | Published |
 | [Consolidated SOP&L](#3-consolidated-sopl) | Multi-entity financial reporting | In progress |
 
 ## 1. Sales Pipeline Analytics
 
-A four-page report for sales leadership and finance. It brings pipeline health, win and loss trends, discounting and manager performance into one place, so the two teams do not have to maintain separate reports.
+A five-page report for sales leadership and finance. It shows what was sold, when deals close, where the revenue comes from, how much depends on a few people, and which open deals have gone stale.
 
-| Cover | Overview |
+| Overview | Accounts & Regions |
 |---|---|
-| ![Sales pipeline cover page](sales-pipeline/assets/cover.png) | ![Sales pipeline overview page](sales-pipeline/assets/overview.png) |
-| **Regional Analysis** | **Manager Analysis** |
-| ![Regional analysis page](sales-pipeline/assets/regional-analysis.png) | ![Manager analysis page](sales-pipeline/assets/manager-analysis.png) |
+| ![Sales overview page](sales-pipeline/assets/previews/02-overview.png) | ![Accounts and regions page](sales-pipeline/assets/previews/03-accounts-and-regions.png) |
+| **Team Performance** | **Pipeline Health** |
+| ![Team performance page](sales-pipeline/assets/previews/04-team-performance.png) | ![Pipeline health page](sales-pipeline/assets/previews/05-pipeline-health.png) |
 
-- Closed deals, win rate, sales cycle and lost deals, compared month over month
-- Performance by region, sector, product and sales manager
-- Star schema with one fact table and four dimensions
-- 35 DAX measures, including dynamic titles and conditional bar colours
-- A field parameter that switches the analysis between sector and product
+- Won revenue, win rate, average deal and sales cycle, each against the quarter before
+- Quarter-end months against the rest: the win rate is 81% against 52%
+- A test for stale deals taken from the data: open longer than any deal ever took to win
+- Chart titles that state the finding and change with the filters
+- Ask Spot, a custom visual that lets an invited reader ask questions in plain words. The AI plans the sums, and the figures are worked out inside the report
+- Star schema with one fact table, four dimensions and 96 documented DAX measures
 
-[Documentation and report file](sales-pipeline/)
+The data describes a fictitious company (CRM Sales Opportunities dataset by Maven Analytics).
+
+[All pages, data model and DAX documentation](sales-pipeline/)
 
 ## 2. Accounts Receivable Dashboard
 
@@ -57,8 +60,8 @@ In progress. The aim is to consolidate financial statements across several busin
 
 ```text
 .
-├── sales-pipeline/         report file (.pbix), documentation and page images
+├── sales-pipeline/         documentation, page images and the earlier report file (.pbix)
 └── accounts-receivable/    documentation, page images and source data
 ```
 
-The sales pipeline report opens in Power BI Desktop, which is free to download from Microsoft.
+The report file in `sales-pipeline` is the first version of that report. It opens in Power BI Desktop, which is free to download from Microsoft.
