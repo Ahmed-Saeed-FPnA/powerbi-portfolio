@@ -36,7 +36,7 @@ Which open deals are real, and which are stale? Open deals by age, manager and p
 
 ### Ask Spot
 
-The speech bubble opens a panel where an invited reader can type a question about the data. See [Ask Spot](#ask-spot-1) for how it works.
+The speech bubble on each of the four analysis pages opens a panel where an invited reader can type a question about the data. See [Ask Spot](#ask-spot-1) for how it works.
 
 ![Overview page with the Ask Spot panel open](assets/previews/06-ask-spot.png)
 
@@ -1712,7 +1712,7 @@ No role is defined in this model, so every reader sees all deals. The data descr
 - The 500 prospecting deals have no engage date, so any Quarter or Month filter leaves them out of the open deal counts.
 - There is no sales target or forecast in the data, so the report cannot say whether results were on plan.
 - `Days Open` runs to the last close date in the data, not to today.
-- The Ask Spot panel sits on the Overview page. The bubble also appears on the other three analysis pages, but clicking it there does not show the panel until the reader goes to Overview.
+- Each analysis page has its own Ask Spot panel, and the sign-in is held only in that panel. A reader who changes page needs a new connection code there.
 
 ## Refresh Behavior
 
